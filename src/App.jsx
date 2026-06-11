@@ -9,8 +9,8 @@ function App() {
     <div className="app">
       {/* Themed header banner describing the board. */}
       <header className="app-header">
-        <h1>🏔️ Explore Nepal</h1>
-        <p>Must-visit travel destinations across the Himalayas</p>
+        <h1>🏔️ Nepal Community Travel Board</h1>
+        <p>Discover 12 community-loved destinations across Nepal, with travel tips and links on every card.</p>
       </header>
 
       {/* The board: map each destination in the data array to a card.
