@@ -31,11 +31,7 @@ The following **optional** features are implemented:
 
 Here's a walkthrough of implemented features:
 
-<img src='' title='Video Walkthrough' width='' alt='Video Walkthrough' />
-
-<!-- Replace the empty src above with your GIF link after recording. -->
-
-GIF created with [Kap](https://getkap.co) / [ScreenToGif](https://www.screentogif.com).
+<img src='walkthrough.gif' title='Video Walkthrough' width='600' alt='Video Walkthrough' />
 
 ## Notes
 
